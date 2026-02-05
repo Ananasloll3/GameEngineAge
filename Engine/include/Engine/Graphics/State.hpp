@@ -1,0 +1,7 @@
+
+enum ScreenState {
+
+    WINDOWED,
+    FULLSCREEN
+};
+
